@@ -60,17 +60,3 @@
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
 
-## Output:
-<img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/1dfa33f5-9f48-43d9-b705-6adad8995051" />
-
-<img width="1917" height="881" alt="image" src="https://github.com/user-attachments/assets/fdce5725-947d-4be3-aa24-5edab9fca9c5" />
-
-<img width="1917" height="882" alt="image" src="https://github.com/user-attachments/assets/db41b033-2e3c-4489-99c1-0bce47aab3d7" />
-
-
-
-### Name:AKASHINI V
-### Register Number:212225230009
-
-## Result: 
-### Thus the simulation on the Postprocessing in additive manufacturing is completed.
